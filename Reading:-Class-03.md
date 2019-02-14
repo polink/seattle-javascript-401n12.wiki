@@ -1,7 +1,8 @@
-##Read
+## Read
 
-##Watch
-###[what the heck is an event loop anyways](https://www.youtube.com/watch?v=8aGhZQkoFbQ)
+## Watch
+
+### [what the heck is an event loop anyways](https://www.youtube.com/watch?v=8aGhZQkoFbQ)
 	• Philip Roberts - JSConf EU
 	
 
