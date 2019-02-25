@@ -22,20 +22,21 @@
 		○ Starting Our Application
 			§ (usual npm i stuff)
 		○ Creating Our Server
-			// server.js
-			// BASE SETUP
+
+// server.js
+// BASE SETUP
 // ==============================================
 			var express = require('express');
 var app     = express();
 var port    =   process.env.PORT || 8080;
-			// ROUTES
+// ROUTES
 // ==============================================
-			// sample route with a route the way we're used to seeing it
+// sample route with a route the way we're used to seeing it
 app.get('/sample', function(req, res) {
     res.send('this is a sample!');  
 });
-			// we'll create our routes here
-			// START THE SERVER
+// we'll create our routes here
+// START THE SERVER
 // ==============================================
 app.listen(port);
 console.log('Magic happens on port ' + port);
@@ -49,8 +50,7 @@ console.log('Magic happens on port ' + port);
 		○ Route Middleware for Parameters
 		○ Login Routes, app.route
 		
-		
-			
+
 	• express middleware
 		○ Intro
 		○ Order of middleware calls
@@ -61,8 +61,11 @@ console.log('Magic happens on port ' + port);
 
 
 ##Watch
+
 	• express middleware explained
+
 ##Skim
+
 	• using express routing;
 		○ Route….
 			§ Methods
@@ -77,6 +80,7 @@ console.log('Magic happens on port ' + port);
 		○ Using middleware - functions that have access to the req and res objects
 
 Middleware functions can perform the following tasks:
+
 	• Execute any code.
 	• Make changes to the request and the response objects.
 	• End the request-response cycle.
