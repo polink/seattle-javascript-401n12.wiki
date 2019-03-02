@@ -11,5 +11,6 @@
 			§ Redis
 	• nosql modeling techniques
 #Watch
+
 sql vs nosql
 https://www.youtube.com/watch?v=ZS_kXvOeQ5Y
