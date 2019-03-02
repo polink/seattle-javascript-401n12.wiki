@@ -1,4 +1,5 @@
 #Read
+
 	• nosql vs sql
 		○ SQL
 			§ MySQL
