@@ -14,3 +14,8 @@
 
 sql vs nosql
 https://www.youtube.com/watch?v=ZS_kXvOeQ5Y
+
+		○ Explanation of SQL
+		○ Database Structure
+			§ Tables
+			§ Products
