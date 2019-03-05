@@ -1,9 +1,10 @@
 #Read
 
-	• [express router.param() middleware](https://expressjs.com/en/4x/api.html#router.param)
-		○ router.param() a good way of getting Lab7 API done?
-	• [mongoose middleware](https://expressjs.com/en/4x/api.html#router.param)
-		○ --- will need to read this one a bit more ---
+[express router.param() middleware](https://expressjs.com/en/4x/api.html#router.param)
+	○ router.param() a good way of getting Lab7 API done?
+
+[mongoose middleware](https://expressjs.com/en/4x/api.html#router.param)
+	○ --- will need to read this one a bit more ---
 
 #Skim and Bookmark
 
