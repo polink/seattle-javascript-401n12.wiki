@@ -1,6 +1,6 @@
 https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-10/resources/stacks_and_queues.html
 
-Stacks
+# Stacks
 Like a stack of plates
 
 Uses Push and Pop like with arrays
@@ -10,6 +10,7 @@ Adds Top and Peek
 Stack is made up of Nodes. Somewhat similar to Linked List by the looks of it.
 
 Common terminology for a stack is
+
 	1. Push - Nodes or items that are put into the stack are pushed
 	2. Pop - Nodes or items that are removed from the stack are popped
 	3. Top - This is the top of the stack.
@@ -18,7 +19,7 @@ Common terminology for a stack is
 Follows these concepts: FILO and LIFO
 
 
-Queues
+# Queues
 Like a queue of people.
 
 Follows FIFO concept.
