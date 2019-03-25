@@ -36,6 +36,7 @@ Reading: Access Control (ACL)
 	
 	
 #Skim
+
 	wiki - rbac	https://en.wikipedia.org/wiki/Role-based_access_control
 		• 1Design
 		• 1.1Standardized levels
@@ -52,6 +53,7 @@ Reading: Access Control (ACL)
 
 
 #Watch
+
 	• rbac tutorial  	https://www.youtube.com/watch?v=C4NP8Eon3cA
 		○ 5 min overview of RBAC
 
