@@ -1,5 +1,6 @@
 Reading: Access Control (ACL)
-#Read
+
+# Read
 
 	5 steps to rbac	https://www.csoonline.com/article/3060780/security/5-steps-to-simple-role-based-access-control.html
 	
@@ -35,7 +36,7 @@ Reading: Access Control (ACL)
 	After this point they list specific information based around the rackspace.com settings.
 	
 	
-#Skim
+# Skim
 
 	wiki - rbac	https://en.wikipedia.org/wiki/Role-based_access_control
 		• 1Design
@@ -52,7 +53,7 @@ Reading: Access Control (ACL)
 
 
 
-#Watch
+# Watch
 
 	• rbac tutorial  	https://www.youtube.com/watch?v=C4NP8Eon3cA
 		○ 5 min overview of RBAC
