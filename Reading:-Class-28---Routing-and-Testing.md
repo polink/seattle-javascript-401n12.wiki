@@ -15,7 +15,9 @@ Going over ES6 stuff - reasoning why we don't have to write 'use strict' w/ Reac
 * Static vs. dynamic, or: rules and how to break them
 * When can I use ES6 modules?
 
-Read [react-router-dom philosophy](https://reacttraining.com/react-router/web/guides/philosophy)
-Read [lifting state up](https://facebook.github.io/react/docs/lifting-state-up.html)
-Skim [mdn import](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import)
+Read [react-router-dom philosophy](https://reacttraining.com/react-router/web/guides/philosophy)<br>
+Goes through different ways of doing routes - in Angular & Ember(?), for example.
+
+Read [lifting state up](https://facebook.github.io/react/docs/lifting-state-up.html)<br>
+Skim [mdn import](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import)<br>
 Skim [mdn export](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/export)
