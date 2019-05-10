@@ -1,7 +1,14 @@
 ## Readings
 * Read [redux readme](http://redux.js.org/)
+Redux is Predictable, Centralized, Debuggable, and Flexible
+
 * Read [redux motivation](http://redux.js.org/docs/introduction/Motivation.html)
+Need to be able to manage active routes and state. Redux aims to make managing a JS app simpler. 
+"Mentos and Coke" analogy.
+
 * Read [redux core concepts](http://redux.js.org/docs/introduction/CoreConcepts.html)
+Lots of switch cases for all of these.
+
 * Read [redux three principles](http://redux.js.org/docs/introduction/ThreePrinciples.html)
 * Read [redux actions](http://redux.js.org/docs/basics/Actions.html)
 * Read [redux reducers](http://redux.js.org/docs/basics/Reducers.html)
