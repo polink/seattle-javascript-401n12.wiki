@@ -1,4 +1,5 @@
 ![cf](http://i.imgur.com/7v5ASc8.png) 34: Hash Tables
+===
 
 ## Resources
 * Watch [what is a hash table?](https://www.youtube.com/watch?v=MfhjkfocRR0)
