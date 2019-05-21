@@ -3,7 +3,7 @@
 
 ## Resources
 * Watch [what is a hash table?](https://www.youtube.com/watch?v=MfhjkfocRR0)
-![Hash Table Chaining](https://imgur.com/a/IURPH2h)
+![Hash Table Chaining](https://i.imgur.com/vlgQzmN.png)<br>
 This video explains that a hash table is an array-like object. If multiple items need to be pushed into the same index, a process called 'chaining' occurs and makes a linked list out of that index.
 
 * Read [basics of hash tables](https://www.hackerearth.com/practice/data-structures/hash-tables/basics-of-hash-tables/tutorial/)
