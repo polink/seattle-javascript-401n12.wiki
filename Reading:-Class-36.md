@@ -2,7 +2,7 @@
 ===
 
 ## Readings
-[async actions](http://redux.js.org/docs/advanced/AsyncActions.html)
+[async actions](http://redux.js.org/docs/advanced/AsyncActions.html)<br>
 Generally, there's lots of code in this documentation.
 
 Actions
